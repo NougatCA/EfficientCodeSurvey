@@ -1,0 +1,79 @@
+index,title,venue,year,bibtex_key,source,is_generation,is_refinement
+3,Self-Refine: Iterative Refinement with Self-Feedback,Advances in Neural Information Processing Systems,2023,madaan2023selfrefine,acm,0,1
+4,EffiBench: Benchmarking the Efficiency of Automatically Generated Code,Advances in Neural Information Processing Systems,2024,huang2024effibench,acm,1,0
+6,Optimizing Code Runtime Performance Through Context-Aware Retrieval-Augmented Generation,2025 IEEE/ACM 33rd International Conference on Program Comprehension (ICPC),2025,acharya2025autopatch,acm,0,1
+7,PCEBench: A Multi-Dimensional Benchmark for Evaluating Large Language Models in Parallel Code Generation,2025 IEEE International Parallel and Distributed Processing Symposium (IPDPS),2025,chen2025pcebench,ieee,1,0
+11,Supersonic: Learning to Generate Source Code Optimizations in C/C++,IEEE Transactions on Software Engineering,2024,chen2024supersonic,ieee,0,1
+12,PerfCoder: Large Language Models for Interpretable Code Performance Optimization,arXiv 2512.14018,2025,yang2025perfcoder,arxiv,0,1
+16,Perfcodegen: Improving performance of llm generated code with execution feedback,2025 IEEE/ACM Second International Conference on AI Foundation Models and Software Engineering (Forge),2025,peng2025perfcodegen,acm,1,1
+17,Integrating Performance Tools in Model Reasoning for GPU Kernel Optimization,arXiv 2510.17158,2025,nichols2025kernel,arxiv,0,1
+18,Instructcoder: Instruction tuning large language models for code editing,Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 4: Student Research Workshop),2024,li2024instructcoder,dblp,0,1
+22,ACECode: A Reinforcement Learning Framework for Aligning Code Efficiency and Correctness in Code Language Models,arXiv 2412.17264,2024,yang2024acecode,arxiv,1,0
+25,An Experimental Study of Real-Life LLM-Proposed Performance Improvements,arXiv 2510.15494,2025,yi2025real-life-improvements,arxiv,0,1
+27,Towards Better Correctness and Efficiency in Code Generation,arXiv 2508.20124,2025,feng2025towards,arxiv,1,0
+28,An exploration of prompting LLMs to generate energy-efficient code,2025 IEEE/ACM 9th International Workshop on Green and Sustainable Software (GREENS),2025,cappendijk2025exploration,acm,1,0
+29,EffiLearner: Enhancing Efficiency of Generated Code via Self-Optimization,Advances in Neural Information Processing Systems,2024,huang2024effilearner,acm,1,1
+33,SWE-fficiency: Can Language Models Optimize Real-World Repositories on Real Workloads?,arXiv 2511.06090,2025,ma2025swefficiency,arxiv,0,1
+38,Performance-Aligned LLMs for Generating Fast Code,arXiv 2404.18864,2024,nichols2024performance,arxiv,1,0
+40,Analyzing Prominent LLMs: An Empirical Study of Performance and Complexity in Solving LeetCode Problems,Proceedings of the 29th International Conference on Evaluation and Assessment in Software Engineering,2025,guimaraes2025analyzing,acm,1,0
+41,Synthesizing Performance Constraints for Evaluating and Improving Code Efficiency,The Thirty-ninth Annual Conference on Neural Information Processing Systems,2025,yang2025wedge,acm,0,1
+43,Generating Energy-Efficient Code via Large-Language Models -- Where are we now?,arXiv 2509.10099,2025,apsan2025generating-energy-efficient,arxiv,1,0
+47,Beyond Correctness: Benchmarking Multi-dimensional Code Generation for Large Language Models,arXiv 2407.11470,2024,zheng2024race,arxiv,1,0
+48,CodeEditorBench: Evaluating Code Editing Capability of Large Language Models,arXiv 2404.03543,2025,guo2024codeeditorbench,arxiv,0,1
+51,Measuring code efficiency optimization capabilities with ACEOB,Journal of Systems and Software,2025,pan2025aceob,elsevier,0,1
+52,Towards Solidity Smart Contract Efficiency Optimization through Code Mining,Proceedings of the 40th ACM/SIGAPP Symposium on Applied Computing,2025,banerjee2025gas,acm,0,1
+54,PEACE: Towards Efficient Project-Level Efficiency Optimization via Hybrid Code Editing,arXiv 2510.17142,2025,ren2025peace,arxiv,0,1
+55,POLO: an LLM-powered project-level code performance optimization framework,Proceedings of the Thirty-Fourth International Joint Conference on Artificial Intelligence,2025,bai2025polo,dblp,0,1
+56,EffiBench-X: A Multi-Language Benchmark for Measuring Efficiency of {LLM}-Generated Code,The Thirty-ninth Annual Conference on Neural Information Processing Systems Datasets and Benchmarks Track,2025,qing2025effibenchx,google,1,0
+59,TRACY: Benchmarking Execution Efficiency of LLM-Based Code Translation,arXiv 2508.11468,2025,gong2025tracy,arxiv,1,0
+63,Rethinking LLM-Based RTL Code Optimization Via Timing Logic Metamorphosis,arXiv 2507.16808,2025,xu2025rtl,arxiv,0,1
+64,A Taxonomy of Inefficiencies in LLM-Generated Python Code,arXiv 2503.06327,2025,abbassi2025taxonomy-inefficiencies,arxiv,1,0
+65,LLM Interactive Optimization of Open Source Python Libraries -- Case Studies and Generalization,arXiv 2312.14949,2024,florath2023interactive,arxiv,0,1
+68,Artemis AI: Multi-LLM Framework for Code Optimisation,2025 IEEE Conference on Artificial Intelligence (CAI),2025,giavrimis2025artemis,ieee,0,1
+71,AlgoTune: Can Language Models Speed Up General-Purpose Numerical Programs?,The Thirty-ninth Annual Conference on Neural Information Processing Systems Datasets and Benchmarks Track,2025,press2025algotune,dblp,0,1
+72,Efficient program optimization through knowledge-enhanced LoRA fine-tuning of large language models,The Journal of Supercomputing,2025,xu2025codeopt,springer,0,1
+73,Code-optimise: Self-generated preference data for correctness and efficiency,Findings of the Association for Computational Linguistics: NAACL 2025,2025,gee2025codeoptimise,dblp,1,0
+75,"Performance analysis of AI-generated code: A case study of Copilot, Copilot Chat, CodeLlaMa, and DeepSeek-Coder models",Empirical Software Engineering,2026,li2026performance,springer,1,0
+77,SysLLMatic: Large Language Models are Software System Optimizers,arXiv 2506.01249,2025,peng2025sysllmatic,arxiv,0,1
+78,LLM4EFFI: Leveraging Large Language Models to Enhance Code Efficiency and Correctness,arXiv 2502.18489,2025,ye2025llm4effi,arxiv,1,1
+79,Energy-Aware Code Generation with LLMs: Benchmarking Small vs. Large Language Models for Sustainable AI Programming,arXiv 2508.08332,2025,ashraf2025energy-aware-generation,arxiv,1,0
+80,How efficient is {LLM}-generated code? A rigorous \& high-standard benchmark,The Thirteenth International Conference on Learning Representations,2025,qiu2025enamel,dblp,1,0
+81,Evaluating the Energy-Efficiency of the Code Generated by LLMs,arXiv 2505.20324,2025,islam2025evaluating-energy-efficiency,arxiv,1,0
+82,On evaluating the efficiency of source code generated by llms,Proceedings of the 2024 IEEE/ACM First International Conference on AI Foundation Models and Software Engineering,2024,niu2024leetcodeeval,acm,1,1
+83,Speed Up Your Code: Progressive Code Acceleration Through Bidirectional Tree Editing,Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers),2025,zhang2025bite,dblp,0,1
+85,When Faster Isn't Greener: The Hidden Costs of LLM-Based Code Optimization,ASE'25-40th International Conference on Automated Software Engineering,2025,coignion2025faster-not-greener,acm,0,1
+88,Search-Based LLMs for Code Optimization,2025 IEEE/ACM 47th International Conference on Software Engineering (ICSE),2025,gao2024sbllm,acm,0,1
+92,ECO: Enhanced Code Optimization via Performance-Aware Prompting for Code-LLMs,arXiv 2510.10517,2025,kim2025eco,arxiv,0,1
+93,A performance study of llm-generated code on leetcode,Proceedings of the 28th international conference on evaluation and assessment in software engineering,2024,coignion2024a-performance-study,acm,1,0
+96,Should AI Optimize Your Code? A Comparative Study of Classical Optimizing Compilers Versus Current Large Language Models,Proceedings of the 2025 Supercomputing Asia Conference,2025,romero2025should-ai-optimize,acm,0,1
+98,AutoOptiCode-LLM: An Autonomous Large Language Model Framework for Intelligent Code Generation and Optimization,2025 6th International Conference on IoT Based Control Networks and Intelligent Systems (ICICNIS),2025,endla2025autoopticodellm,ieee,0,1
+99,"Ai-powered, but power-hungry? energy efficiency of llm-generated code",2025 IEEE/ACM Second International Conference on AI Foundation Models and Software Engineering (Forge),2025,solovyeva2025ai-power-hungry,acm,1,0
+100,Coffe: A code efficiency benchmark for code generation,Proceedings of the ACM on Software Engineering,2025,peng2025coffe,acm,1,0
+101,Opal: A Modular Framework for Optimizing Performance using Analytics and LLMs,arXiv 2510.00932,2025,zaeed2025opal,arxiv,0,1
+105,SpeedGen: Enhancing Code Efficiency through Large Language Model-Based Performance Optimization,"2025 IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER)",2025,purschke2025speedgen,ieee,0,1
+108,Autocomp: {LLM}-Driven Code Optimization for Tensor Accelerators,Machine Learning for Computer Architecture and Systems 2025,2025,hong2025autocomp,dblp,0,1
+112,Evaluating Efficiency and Novelty of LLM-Generated Code for Graph Analysis,2025 IEEE High Performance Extreme Computing Conference (HPEC),2025,nia2025evaluating-efficiency-novelty,dblp,1,0
+113,SwizzlePerf: Hardware-Aware {LLM}s for {GPU} Kernel Performance Optimization,Machine Learning for Systems 2025,2025,tschand2025swizzleperf,dblp,0,1
+115,Investigating Execution-Aware Language Models for Code Optimization,2025 IEEE/ACM 33rd International Conference on Program Comprehension (ICPC),2025,di2025investigating,acm,0,1
+122,{LLM} Program Optimization via Retrieval Augmented Search,ICLR 2025 Third Workshop on Deep Learning for Code,2025,anupam2025ras,dblp,0,1
+126,Agentic Auto-Scheduling: An Experimental Study of LLM-Guided Loop Optimization,International Conference on Parallel Architectures and Compilation Techniques,2025,merouani2025compilot,ieee,0,1
+127,CodeUltraFeedback: An LLM-as-a-Judge Dataset for Aligning Large Language Models to Coding Preferences,ACM Transactions on Software Engineering and Methodology,2025,weyssow2025codeultrafeedback,acm,1,1
+130,{SWE}-Perf: Can Language Models Optimize Code Performance on Real-World Repositories?,NeurIPS 2025 Fourth Workshop on Deep Learning for Code,2025,he2025sweperf,dblp,0,1
+131,EnergyBench: Holistic Benchmark for Correct and Energy-Efficient LLM-Generated Code,2025 3rd International Conference on Federated Learning Technologies and Applications (FLTA),2025,ionescu2025energybench,ieee,1,0
+132,Mercury: A Code Efficiency Benchmark for Code Large Language Models,Advances in Neural Information Processing Systems,2024,du2024mercury,acm,1,0
+134,FasterPy: An LLM-based Code Execution Efficiency Optimization Framework,arXiv 2512.22827,2025,wu2025fasterpy,arxiv,0,1
+137,NoFunEval: Funny How Code {LM}s Falter on Requirements Beyond Functional Correctness,First Conference on Language Modeling,2024,singhal2024nofuneval,dblp,0,1
+139,EffiCoder: Enhancing Code Generation in Large Language Models through Efficiency-Aware Fine-tuning,Forty-second International Conference on Machine Learning,2025,huang2025efficoder,dblp,1,0
+141,Evaluating Language Models for Efficient Code Generation,First Conference on Language Modeling,2024,liu2024dpe,dblp,1,0
+151,Measuring the Runtime Performance of C++ Code Written by Humans Using Github Copilot,2025 IEEE/ACM 47th International Conference on Software Engineering (ICSE),2025,erhabor2025measuring,acm,1,0
+153,Codearena: A collective evaluation platform for llm code generation,Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 3: System Demonstrations),2025,du2025codearena,dblp,1,0
+156,An Evaluation of Large Language Models for Code Optimization,2025 10th International Conference on Smart and Sustainable Technologies (SpliTech),2025,tapia2025evaluation-llm-optimization,ieee,0,1
+158,Learning Performance-Improving Code Edits,The Twelfth International Conference on Learning Representations,2024,Shypula2024pie,dblp,0,1
+159,SemOpt: LLM-Driven Code Optimization via Rule-Based Analysis,arXiv 2510.16384,2025,zhao2025semopt,arxiv,0,1
+160,ECCO: Can we improve model-generated code efficiency without sacrificing functional correctness?,Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing,2024,waghjale2024ecco,dblp,1,1
+161,Codedpo: Aligning code models with self generated and verified source code,Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers),2025,zhang2025codedpo,snowball,1,0
+162,Tritonbench: Benchmarking large language model capabilities for generating triton operators,Findings of the Association for Computational Linguistics: ACL 2025,2025,li2025tritonbench,snowball,1,0
+163,Comparative Analysis of Styles in LLM-Generated Code for LeetCode Problems: A Preliminary Study,"2025 IEEE 49th Annual Computers, Software, and Applications Conference (COMPSAC)",2025,zhang2025comparative-analysis,snowball,1,0
+164,Deepdev-perf: a deep learning-based approach for improving software performance,Proceedings of the 30th ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering,2022,garg2022deepdevperf,snowball,0,1
+165,A Problem-Oriented Perspective and Anchor Verification for Code Optimization,arXiv 2406.11935,2025,ye2024problem,snowball,0,1
+166,"Agentic AI Serverless Code Generation: Towards Autonomous Improvement of Performance, Cost, and Code Quality",Proceedings of the 26th International Middleware Conference,2025,chen2025agentic-ai-serverless,snowball,0,1

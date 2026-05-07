@@ -1,0 +1,12 @@
+Efficien*
+Inefficien*
+Efficiency-*
+Performance
+Performance-*
+Code Optimization
+Execution Time
+Runtime
+Speedup
+Memory Usage
+Energy Consumption
+Green
